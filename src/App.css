@@ -1,0 +1,116 @@
+@import "tailwindcss";
+
+:root {
+  --color-onyx-900: #17171c;
+}
+
+@theme {
+  --color-primary-blue-50: #e6fcfe;
+  --color-primary-blue-100: #cef9fd;
+  --color-primary-blue-200: #9cf2fc;
+  --color-primary-blue-300: #6becfa;
+  --color-primary-blue-400: #39e6f9;
+  --color-primary-blue-500: #08dff7;
+  --color-primary-blue-600: #06b3c6;
+  --color-primary-blue-700: #058694;
+  --color-primary-blue-800: #035963;
+  --color-primary-blue-900: #022d31;
+  --color-primary-blue-950: #011f23;
+
+  --color-secondary-blue-50: #eef1f6;
+  --color-secondary-blue-100: #dde4ee;
+  --color-secondary-blue-200: #bbc8dd;
+  --color-secondary-blue-300: #99adcc;
+  --color-secondary-blue-400: #7791bb;
+  --color-secondary-blue-500: #5576aa;
+  --color-secondary-blue-600: #445e88;
+  --color-secondary-blue-700: #334766;
+  --color-secondary-blue-800: #222f44;
+  --color-secondary-blue-900: #111822;
+  --color-secondary-blue-950: #0c1018;
+
+  --color-tertiary-blue-50: #e6f7fe;
+  --color-tertiary-blue-100: #ceeffd;
+  --color-tertiary-blue-200: #9ddffb;
+  --color-tertiary-blue-300: #6bcffa;
+  --color-tertiary-blue-400: #3abff8;
+  --color-tertiary-blue-500: #09aff6;
+  --color-tertiary-blue-600: #078cc5;
+  --color-tertiary-blue-700: #056994;
+  --color-tertiary-blue-800: #044662;
+  --color-tertiary-blue-900: #022331;
+  --color-tertiary-blue-950: #011822;
+
+  --color-onyx-50: #f1f1f3;
+  --color-onyx-100: #e3e3e8;
+  --color-onyx-200: #c7c7d1;
+  --color-onyx-300: #acacb9;
+  --color-onyx-400: #9090a2;
+  --color-onyx-500: #74748b;
+  --color-onyx-600: #5d5d6f;
+  --color-onyx-700: #464653;
+  --color-onyx-800: #2e2e38;
+  --color-onyx-900: #17171c;
+  --color-onyx-950: #101013;
+
+  --primary-font: 'Redifine', sans-serif;
+}
+
+body {
+  font-size: 16px;
+  color: var(--color-onyx-900);
+  font-family: var(--primary-font);
+}
+
+section {
+  max-width: 2000px;
+  margin: 0 auto;
+}
+
+@font-face {
+  font-family: 'Redifine';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url('/public/Redifine.ttf') format('truetype');
+}
+
+@font-face {
+  font-family: 'Redifine';
+  font-style: bold;
+  font-weight: 700;
+  font-display: swap;
+  src: url('/public/Redifine-Bold.ttf') format('truetype');
+}
+
+@font-face {
+  font-family: 'Redifine';
+  font-style: bold italic;
+  font-weight: 700;
+  font-display: swap;
+  src: url('/public/Redifine-Bold-Italic.ttf') format('truetype');
+}
+
+@font-face {
+  font-family: 'Redifine';
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+  src: url('/public/Redifine-Italic.ttf') format('truetype');
+}
+
+@font-face {
+  font-family: 'Redifine';
+  font-style: light;
+  font-weight: 300;
+  font-display: swap;
+  src: url('/public/Redifine-Light.ttf') format('truetype');
+}
+
+@font-face {
+  font-family: 'Redifine';
+  font-style: light italic;
+  font-weight: 300;
+  font-display: swap;
+  src: url('/public/Redifine-Light-Italic.ttf') format('truetype');
+}
